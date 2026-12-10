@@ -205,6 +205,17 @@
       ]
     },
     {
+      "name": "La Chevre",
+      "perm": [
+        "dj",
+        "bar",
+        "secu",
+        "pho",
+        "dan",
+        "ad"
+      ]
+    },
+    {
       "name": "Lairiya",
       "perm": [
         "bar"
