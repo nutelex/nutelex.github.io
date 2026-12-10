@@ -1,5 +1,5 @@
 //AUTO GENERATED DO NOT EDIT!
-//VRCWMT - UTC 11/23/26 01:50 AM - V1.4.0
+//VRCWMT - UTC 12/10/26 12:27 AM - V1.4.0
 //WorldName: MURDER DRONES
 //WorldDescription: Murder Drones Hub
 //WorldCreator: MagmaMCNet
@@ -49,6 +49,7 @@ Ad Loud
 B4rTux
 Gl1tchT3k
 Kritika-VRcity
+La Chevre
 Noa-Pink
 Noxysis
 Sharwarmax
